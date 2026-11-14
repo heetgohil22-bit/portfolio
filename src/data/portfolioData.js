@@ -1,0 +1,183 @@
+const portfolioData = {
+  page: {
+    title: 'Heet Gohil — Creative Developer',
+    description: 'Heet Gohil is a creative developer building useful digital experiences with code, curiosity, and a little experimentation.',
+  },
+  identity: {
+    name: 'Heet Gohil',
+    monogram: 'HG',
+    role: 'Creative Developer',
+    study: 'Computer Engineering',
+    tagline: 'I turn curious ideas into useful digital things.',
+    availability: 'Available for freelance',
+    introduction:
+      'First-year Computer Engineering student exploring the space between full-stack development, AI, and ideas worth bringing to life.',
+    about:
+      'First-year B.Tech Computer Engineering student, full-stack developer and AI enthusiast. I build modern web applications and explore new ideas through projects and hackathons. Highly adaptable and always eager to learn, I turn creative ideas into clean code.',
+    email: 'heetgohil22@gmail.com',
+    github: 'https://github.com/heetgohil22-bit',
+    linkedin: 'https://www.linkedin.com/in/heet-gohil-0b9a85384/',
+    resume: '/cv.pdf',
+    socialLinks: [
+      { label: 'GitHub', mark: 'GH', hrefKey: 'github' },
+      { label: 'LinkedIn', mark: 'IN', hrefKey: 'linkedin' },
+    ],
+  },
+  navigation: [
+    { id: 'home', label: 'Home' },
+    { id: 'work', label: 'Work' },
+    { id: 'about', label: 'About' },
+    { id: 'journey', label: 'Journey' },
+    { id: 'skills', label: 'Skills' },
+    { id: 'services', label: 'Services' },
+    { id: 'contact', label: 'Contact' },
+  ],
+  hero: {
+    eyebrow: 'DEVELOPER / BUILDER / CURIOUS BY DEFAULT',
+    firstLine: 'Heet',
+    accentWord: 'Gohil',
+    image: '/images/hero.png',
+    imageAlt: 'Portrait of Heet Gohil',
+    imageMark: 'HG',
+    artWords: ['CREATE', 'DEVELOPER'],
+    imageCaption: 'A LITTLE BIT OF CODE. A LOT OF CURIOSITY.',
+    availabilityLabel: 'Available for freelance',
+    workLinkLabel: 'Explore my work',
+    aboutLinkLabel: 'A little about me',
+    scrollLabel: 'SCROLL TO EXPLORE · SCROLL TO EXPLORE ·',
+    scrollLinkLabel: 'Scroll down to explore',
+    marquee: ['IDEAS INTO INTERFACES', 'CURIOSITY INTO CODE', 'BUILT WITH INTENTION'],
+  },
+  work: {
+    eyebrow: 'STAGE TWO',
+    title: 'Featured work',
+    preview: 'The project stories and interactive work index are up next.',
+    projects: [
+      {
+        title: 'Project Polis Dashboard',
+        category: 'Analytics / Dashboard',
+        description: 'An analytics dashboard with interactive visualizations, live data monitoring and a modern, enterprise-focused interface.',
+        stack: ['React', 'Three.js', 'D3', 'WebSockets'],
+        image: '/images/project1.jpg',
+        imageAlt: 'Project Polis Dashboard screenshot',
+        link: 'https://heetgohil22-bit.github.io/project-polis-/',
+      },
+      {
+        title: 'Scientific Calculator',
+        category: 'Web App / Calculator',
+        description: 'A scientific calculator with a clean, intuitive interface designed to make everyday and advanced calculations feel effortless.',
+        stack: ['HTML', 'CSS', 'JavaScript'],
+        image: '/images/project2.jpg',
+        imageAlt: 'Scientific Calculator screenshot',
+        link: 'https://heetgohil22-bit.github.io/scientific-calculator/',
+      },
+      {
+        title: 'Manoj Tailors',
+        category: 'Business Website',
+        description: 'A modern shop website presenting custom tailoring services, business information and a responsive experience for customers.',
+        stack: ['HTML', 'CSS', 'JavaScript'],
+        image: '/images/project3.jpg',
+        imageAlt: 'Manoj Tailors website screenshot',
+        link: 'https://heetgohil22-bit.github.io/tailor-website/',
+      },
+      {
+        title: 'Emergency Help Portal',
+        category: 'Emergency / Utility',
+        description: 'A quick-access assistance website bringing important contacts, essential services and emergency resources together.',
+        stack: ['HTML', 'CSS', 'JavaScript'],
+        image: '/images/project4.jpg',
+        imageAlt: 'Emergency Help Portal screenshot',
+        link: 'https://heetgohil22-bit.github.io/emergency/',
+      },
+      {
+        title: 'GradeGlider',
+        category: 'EdTech Web Application',
+        description: 'A student performance platform for tracking academic records, calculating grades and organizing student data.',
+        stack: ['Student Management', 'Grade Analytics', 'Cloud Database'],
+        image: '/images/project5.jpg',
+        imageAlt: 'GradeGlider student performance platform screenshot',
+        link: 'https://gradeglider-hub.lovable.app',
+      },
+    ],
+  },
+  about: {
+    eyebrow: 'STAGE THREE',
+    title: 'More about me',
+    preview: 'My story, milestones, skill groups, and GitHub activity are coming next.',
+    image: '/images/about.png',
+    imageAlt: 'Portrait of Heet Gohil',
+    skills: ['C++', 'Python', 'Java', 'HTML/CSS', 'JavaScript', 'Data Structures & Algorithms'],
+    stats: [
+      { value: 300, suffix: '+', label: 'Problems solved' },
+      { value: 5, suffix: '', label: 'Projects built' },
+      { value: 2, suffix: '', label: 'Internships' },
+      { value: 15, suffix: '+', label: 'Technical skills' },
+    ],
+  },
+  journey: {
+    title: 'How I got here',
+    milestones: [
+      { title: 'Computer Engineering', description: 'First-year B.Tech student, building strong foundations.' },
+      { title: 'First projects', description: 'Turning small ideas into real websites and applications.' },
+      { title: 'Internships', description: 'Learning through hands-on work in full-stack and AI roles.' },
+      { title: 'Hackathons', description: 'Building and presenting ideas with a team under pressure.' },
+    ],
+  },
+  skills: {
+    title: 'Skills & experiments',
+    groups: [
+      { title: 'Programming', skills: ['C++', 'Python', 'Java'] },
+      { title: 'Web', skills: ['HTML', 'CSS', 'JavaScript'] },
+      { title: 'Foundations', skills: ['Data structures', 'Algorithms', 'Problem solving'] },
+      { title: 'Exploring', skills: ['Full stack', 'AI', 'Product thinking'] },
+    ],
+  },
+  achievements: [
+    {
+      title: '300+ DSA problems solved',
+      description: 'Consistent practice across data structures, algorithms, and competitive programming.',
+    },
+    {
+      title: '2 internships completed',
+      description: 'Experience across full-stack development and AI roles.',
+    },
+    {
+      title: 'Active hackathon participant',
+      description: 'Building and presenting ideas with a team under pressure.',
+    },
+  ],
+  services: [
+    { title: 'Software Development', icon: '💻', description: 'Strong foundation in C++, Java, and Python. Focused on building efficient and scalable solutions.' },
+    { title: 'Web Development', icon: '🌐', description: 'Responsive and user-friendly websites using HTML, CSS, and JavaScript.' },
+    { title: 'Data Structures & Algorithm', icon: '🧠', description: 'Problem-solving using optimized approaches and clean logic.' },
+    { title: 'Backend Basics', icon: '⚙️', description: 'Understanding of APIs, logic building, and server-side fundamentals.' },
+    { title: 'Project Building', icon: '🚀', description: 'Hands-on experience creating real-world projects and prototypes.' },
+    { title: 'Hackathons & Innovation', icon: '🏆', description: 'Actively building and presenting solutions under pressure.' },
+  ],  contact: {
+    title: "Let's make something useful.",
+    formspreeEndpoint: 'https://formspree.io/f/YOUR_FORM_ID',
+    fields: [
+      { name: 'name', label: 'Name', placeholder: 'Your name' },
+      { name: 'email', label: 'Email', placeholder: 'you@example.com' },
+      { name: 'subject', label: "I'm here for", placeholder: 'A project, an idea, or just to say hello' },
+      { name: 'message', label: 'Message', placeholder: 'Tell me a little about your idea' },
+    ],
+    formSuccess:
+      'Thank you for getting in touch. Your inquiry has been received and I will respond within 24-48 hours.',
+    formNotConnected:
+      'The contact form is not connected yet. Please email me directly.',
+  },
+  stages: {
+    footer: 'STAGE 01 / 04',
+    status: 'IN PROGRESS',
+    sections: [
+      { id: 'work', title: 'Featured work', stage: '02', summary: 'The project stories and interactive work index are up next.' },
+      { id: 'about', title: 'More about me', stage: '03', summary: 'My story, milestones, skill groups, and GitHub activity are coming next.' },
+      { id: 'journey', title: 'How I got here', stage: '03', summary: 'The interactive milestone deck is in the next build stage.' },
+      { id: 'skills', title: 'Skills & experiments', stage: '03', summary: 'Skill groups, project experiments, and the technology marquee are coming in the next build stage.' },
+      { id: 'contact', title: "Let's make something useful", stage: '04', summary: 'Contact links and the Formspree message form are coming in the final build stage.' },
+    ],
+  },
+}
+
+export default portfolioData
